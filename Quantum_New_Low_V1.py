@@ -68,9 +68,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -3524,17 +3524,17 @@ Exact XOR Distribution | Exact Global MAP
 loto7_4744_k103.csv
 VALIDACIJA | NLL 16.55264079
 TEST       | NLL 16.54594810
-NEXT       | 08 25 26 29 34 35 37
+NEXT       | 08 x 26 y 34 z 37
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | NLL 16.54727836
 TEST       | NLL 16.56021939
-NEXT       | 03 05 08 11 21 22 23
+NEXT       | 03 x 08 y 21 z 23
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | NLL 16.54641381
 TEST       | NLL 16.54829521
-NEXT       | 07 23 30 33 34 35 37
+NEXT       | 07 x 30 y 34 z 37
 
 ==================================================================
 """
